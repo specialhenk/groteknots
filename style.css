@@ -81,8 +81,8 @@ button {
     'FILL' 0,
     'wght' 400,
     'GRAD' 0,
-    'opsz' 40;
-  font-size: 40px;
+    'opsz' 24;
+  font-size: 28px;
 }
 
 /* ==========================================================================
@@ -96,7 +96,7 @@ button {
 }
 
 .logo img {
-  width: 45px;
+  width: 28px;
 }
 
 /* Mobiele drawer navigatie */
@@ -277,9 +277,9 @@ button {
     width: min(100% - 2rem, 730px);
   }
 
-  .logo img {
+  /*.logo img {
     width: 60px;
-  }
+  }*/
 
   /* 2-koloms grid */
   .main-grid {
