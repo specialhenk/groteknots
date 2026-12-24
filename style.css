@@ -63,7 +63,7 @@ button {
 }
 
 .container {
-  width: min(100% - 2rem, 1110px);
+  width: min(100% - 2rem, 768px);
   margin-inline: auto;
   padding-block: 1.75rem 5rem;
 }
@@ -294,6 +294,7 @@ button {
 @media (min-width: 1280px) {
   .container {
     padding-top: 5.5rem;
+    width: min(100% - 2rem, 1110px);
   }
 
   .header {
