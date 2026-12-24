@@ -292,7 +292,7 @@ button {
 
   /* 2-koloms grid */
   .main-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 350px);
     gap: 3rem 1.875rem;
   }
 
@@ -313,7 +313,7 @@ button {
 /* ==========================================================================
    Desktop-versie: 3 kolommen (vanaf 1024px)
    ========================================================================== */
-@media (min-width: 1024px) {
+@media (min-width: 1280px) {
   .container {
     padding-top: 5.5rem;
   }
@@ -324,7 +324,7 @@ button {
 
   /* 3-koloms grid */
   .main-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 350px);
     gap: 4.5rem 1.875rem;
   }
 
