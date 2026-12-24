@@ -267,29 +267,6 @@ button {
     width: 60px;
   }
 
-  /* Horizontale navigatie */
-  .menu-toggle,
-  .menu-close,
-  .nav-overlay {
-    display: none;
-  }
-
-  .nav {
-    position: static;
-    width: auto;
-    height: auto;
-    padding: 0;
-    transform: none;
-    background: transparent;
-  }
-
-  .nav-list {
-    flex-direction: row;
-    gap: 2.5rem;
-    font-size: 0.9375rem;
-    color: var(--clr-dark-grayish-blue);
-  }
-
   /* 2-koloms grid */
   .main-grid {
     grid-template-columns: repeat(2, 350px);
@@ -320,6 +297,29 @@ button {
 
   .header {
     margin-bottom: 3.4rem;
+  }
+
+  /* Horizontale navigatie */
+  .menu-toggle,
+  .menu-close,
+  .nav-overlay {
+    display: none;
+  }
+
+  .nav {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 0;
+    transform: none;
+    background: transparent;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    gap: 2.5rem;
+    font-size: 0.9375rem;
+    color: var(--clr-dark-grayish-blue);
   }
 
   /* 3-koloms grid */
