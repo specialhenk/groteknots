@@ -261,6 +261,7 @@ button {
 @media (min-width: 768px) {
   .container {
     padding-top: 3rem;
+    width: min(100% - 2rem, 730px);
   }
 
   .logo img {
