@@ -167,7 +167,7 @@ button {
   gap: 1rem;
 }
 
-.hero-image {
+.hero-image img {
   height: 300px;      /* vaste hoogte */
   object-fit: cover;  /* trimt links/rechts zonder te vervormen */
   object-position: center; /* of: left center / right center */
